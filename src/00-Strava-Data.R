@@ -123,7 +123,8 @@ activities |>
   filter(position_lat < 178) |> 
   filter(speed > 2) |> 
   ggplot(aes(position_long, position_lat, group = activity)) +
-  geom_path(color = "#FC5200") +
+  geom_path(color = "#FC5200",
+            linewidth = 0.35) +
   facet_wrap(. ~ activity,
              scales = "free",
              ncol = 10
